@@ -841,63 +841,70 @@ footer{padding:28px 0 36px;color:var(--text-3);font-size:13px}
           <span class="win-dot" style="background:#3d5a5e"></span>
           <span>ai-radar — daily brief</span>
           <span style="color:#5f8a84">/</span>
-          <span>SAT · NOV 21, 2026 · EDITION 035</span>
+          <span>THU · NOV 26, 2026 · EDITION 040</span>
           <span style="color:#5f8a84">/</span>
-          <span>The AI Radar — Saturday, November 21, 2026</span>
+          <span>The AI Radar — Thursday, November 26, 2026</span>
           <span class="radar-status" id="radarStatus">FEED SYNCED</span>
           <span class="radar-live"><i></i>LATEST BRIEF</span>
         </div>
         <div class="radar-body">
           <div class="radar-tldr">
             <b>TL;DR — THE 20-SECOND VERSION</b>
-            <span id="tldrText">Claude may have helped crack the biggest mystery in mathematics — a claimed proof of the Riemann hypothesis that independent mathematicians are already re-checking, and so far it compiles clean. Plus: Anthropic&rsquo;s stock gave back its IPO pop as a $901 billion compute bill came into view, Google&rsquo;s cheaper Gemini 4 Neon topped the coding charts, a strong open model that fits on a laptop, OpenAI tests AI on real drug research, and agents now file half the tickets at Linear. Here is what actually matters, in plain words.</span><span class="cursor" id="tldrCursor" aria-hidden="true" hidden></span>
+            <span id="tldrText">A chemistry tool from Google DeepMind took three Gemini models from under 4% to about 97% at naming molecules — not because the models got smarter, but because they finally got the right tools. Claude quietly rebuilt the engine behind its own API and cut CPU use by about 70%. OpenAI is testing a way to run your prompts so even OpenAI cannot see them. Plus: an AI system that published six math papers in one day (claims, not yet checked), three ex-xAI founders building a time machine for the internet, an open-source shield for unpatched Linux servers, and NVIDIA giving away the data behind a document-reading model. Here is what actually matters, in plain words.</span><span class="cursor" id="tldrCursor" aria-hidden="true" hidden></span>
           </div>
           <div class="radar-grid">
             <article class="story featured">
-              <div class="story-top"><span class="stag">01</span><span class="stag">RESEARCH</span><span class="stag">ANTHROPIC</span><span class="sdate">NOV 20, 2026</span></div>
-              <h3>A 167-year-old math mystery may have just fallen — with Claude&rsquo;s help</h3>
-              <p>Anthropic mathematician Levent Alp&ouml;ge says he and Claude found a proof of the Riemann hypothesis, the prime-number puzzle unsolved since 1859, and released it as a huge machine-checked proof written in Lean. Independent mathematicians have already recompiled it without errors &mdash; MIT&rsquo;s Andrew Sutherland says the chance anything is fishy is &ldquo;approximately zero&rdquo; &mdash; while final checks that the code proves the real statement, and not a lookalike, are still running.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: If it holds, this is AI helping solve the most famous open problem in math &mdash; frontier science, not autocomplete. The $1 million Clay prize still needs publication and two years of scrutiny, so hold the confetti. But only just.</div>
-              <a class="src" href="https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/" target="_blank" rel="noopener">SOURCE → SCIENTIFIC AMERICAN</a>
+              <div class="story-top"><span class="stag">01</span><span class="stag">SCIENCE</span><span class="stag">GOOGLE DEEPMIND</span><span class="sdate">NOV 26, 2026</span></div>
+              <h3>Give Gemini the right chemistry tools, and it goes from under 4% to about 97%</h3>
+              <p>Google DeepMind launched Mass Spec Skills on November 26 — a toolset that connects Gemini models to real mass spectrometry software and public chemistry databases, live now on Google Antigravity. On their own, three Gemini models named the right molecule from lab data less than 4% of the time. With the tools plugged in, all three hit about 97% — and the small, cheap model matched the big frontier ones. Google is offering 10,000 researchers six months of free access at the highest tier.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The lesson is bigger than chemistry: the model was never the bottleneck — the tools were. A small model with the right instruments beat a giant model guessing alone. That is a hopeful pattern for every field, including ours: connect AI to real data and real tools before you blame the model.</div>
+              <a class="src" href="https://finance.biggo.com/news/ca691996-9be2-4650-a7ba-7a03c94c5036" target="_blank" rel="noopener">SOURCE → BIGGO FINANCE · NOV 26</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">02</span><span class="stag">MARKETS</span><span class="stag">ANTHROPIC</span><span class="sdate">NOV 20, 2026</span></div>
-              <h3>Anthropic&rsquo;s stock gave back its pop &mdash; the market read the $901 billion bill</h3>
-              <p>ANT closed its second day at $88.91, down 8.5%, as the IPO formally closed with $93.5 billion in gross proceeds plus a $26 billion private placement. The prospectus also lays out about $900.9 billion in compute and lease commitments stretching to 2045. Revenue is growing fast &mdash; up 47% last quarter &mdash; but compute spending grew faster, and the company swung back to an operating loss.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The money is real, and so is the bill. Anthropic now has the cash to build &mdash; and a very public price tag it has to justify every single trading day.</div>
-              <a class="src" href="https://www.fool.com/investing/2026/11/20/why-anthropic-stock-is-falling-today/" target="_blank" rel="noopener">SOURCE → THE MOTLEY FOOL</a>
+              <div class="story-top"><span class="stag">02</span><span class="stag">UNDER THE HOOD</span><span class="stag">ANTHROPIC</span><span class="sdate">NOV 25, 2026</span></div>
+              <h3>Claude rebuilt the engine behind its own API — and cut CPU use by about 70%</h3>
+              <p>Anthropic said on November 25 that it moved its Messages API from Python to Rust, and Claude did most of the work — it wrote the first version of the core request path in about a week, for a team that started with no Rust experience. Public traffic switched over in September with no downtime. CPU use per request fell about 70%, memory per request dropped more than 80%, and Claude Code answers start about 20% faster.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: This is AI building the factory it runs in — and the savings are real engineering numbers, not a demo. Anthropic has not said whether API prices will drop, but when the same answer costs 70% less computer to produce, cheaper AI gets easier to offer.</div>
+              <a class="src" href="https://blog.lexx.in/news/anthropic-claude-rebuilt-api-rust-70-percent-less-cpu-nov-2026/" target="_blank" rel="noopener">SOURCE → LEXXWIRE · NOV 26</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">03</span><span class="stag">MODELS</span><span class="stag">GOOGLE</span><span class="sdate">NOV 20, 2026</span></div>
-              <h3>Google&rsquo;s Gemini 4 Neon tops the coding charts &mdash; for less than half the price</h3>
-              <p>Gemini 4 Neon now ranks first on the Models Engineering Index, ahead of Claude Opus 5.5 and GPT-6.2 on major benchmarks, while costing significantly less than both on coding tasks. It is the cheaper mid-tier of the Gemini 4 family, built for the everyday coding and analysis work most teams actually run all day.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The frontier race is turning into a price race. When the cheaper model also wins on quality, a lot of teams quietly change their default &mdash; and the expensive tiers have to earn their keep.</div>
-              <a class="src" href="https://tokenreporter.ai/" target="_blank" rel="noopener">SOURCE → THE TOKEN REPORTER</a>
+              <div class="story-top"><span class="stag">03</span><span class="stag">PRIVACY</span><span class="stag">OPENAI</span><span class="sdate">NOV 25, 2026</span></div>
+              <h3>OpenAI is testing prompts that even OpenAI cannot read</h3>
+              <p>OpenAI started testing Private Inference with a small group of business customers, Sam Altman announced on November 25. Your prompts run on isolated, confidential-computing hardware, with controls designed so OpenAI staff cannot see the content while the model works on it. It sits inside OpenAI&rsquo;s Private Intelligence suite, alongside Zero Data Retention and Private Safety Processing, which checks for misuse without giving staff access to the underlying content. No price or general release date yet.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Plenty of real work — health, legal, finance, student records — stays out of AI tools because someone could, in theory, read it. If the &ldquo;nobody can read it, not even us&rdquo; promise holds up, a whole category of careful, sensitive work becomes fair game.</div>
+              <a class="src" href="https://www.socialsamosa.com/news-2/openai-tests-private-inference-data-privacy-for-business-customers-12842744" target="_blank" rel="noopener">SOURCE → SOCIAL SAMOSA · NOV 26</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">04</span><span class="stag">OPEN WEIGHTS</span><span class="stag">THINKING MACHINES</span><span class="sdate">NOV 20, 2026</span></div>
-              <h3>A serious open model that fits on your laptop: Inkling 2 Mini</h3>
-              <p>Thinking Machines Lab released Inkling 2 Mini with open weights on November 20 &mdash; a 26.4B-parameter model with a looped design that re-uses its middle layers to reason more per token, in roughly a 20GB memory footprint. The lab says it leads open-weights models under 100B parameters on benchmarks such as DeepSWE, and it is also available through its Tinker platform.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Frontier-ish smarts you can download and run yourself &mdash; no API bill, and your data never leaves your machine. That used to be a toy category. It is a real option now.</div>
-              <a class="src" href="https://onthewire.ai/section/models" target="_blank" rel="noopener">SOURCE → ON THE WIRE</a>
+              <div class="story-top"><span class="stag">04</span><span class="stag">RESEARCH</span><span class="stag">GOOGLE</span><span class="sdate">NOV 25, 2026</span></div>
+              <h3>Google&rsquo;s Cogentic published six math papers in one day — read them as claims, for now</h3>
+              <p>Google Research released six papers on November 25 from Cogentic, its multi-agent math system running on Gemini 4. The claims are big: a proven subexponential factoring algorithm, better discrete-log bounds, and progress on a communication-complexity problem open since 2014. The honest part: formal Lean 4 versions are promised for computer checking, but peer review and those proof releases are still pending — so today these are claims from a strong team, not settled results.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: AI doing original math at this pace would change research itself — but math is exactly the field where &ldquo;trust me&rdquo; is not enough, and everyone involved knows it. Watch for the Lean files and outside checks; that is where this story will be won or lost.</div>
+              <a class="src" href="https://emergent.sh/news/google-cogentic-ai-releases-6-math-papers-one" target="_blank" rel="noopener">SOURCE → EMERGENT · NOV 25</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">05</span><span class="stag">SCIENCE</span><span class="stag">OPENAI</span><span class="sdate">NOV 20, 2026</span></div>
-              <h3>OpenAI is testing AI on real drug research &mdash; meet MedChemBench</h3>
-              <p>OpenAI introduced MedChemBench: 99 medicinal-chemistry problems drawn from real papers and patents &mdash; read a molecule, weigh the experimental evidence, choose the next compound. GPT-6.2 Astra scored 84.5% at its highest reasoning setting, strongest at reconstructing molecules and explaining evidence, weaker at picking compounds and predicting their numbers.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: This is the honest way to judge AI in science: hard, real tasks, with the weak spots printed next to the score. Drug discovery is slow and expensive &mdash; even small, real wins matter.</div>
-              <a class="src" href="https://join.dev/" target="_blank" rel="noopener">SOURCE → JOIN.DEV · TODAY IN AI</a>
+              <div class="story-top"><span class="stag">05</span><span class="stag">STARTUPS</span><span class="stag">XAI ALUMNI</span><span class="sdate">NOV 24, 2026</span></div>
+              <h3>Three ex-xAI founders built a time machine for the internet</h3>
+              <p>Guodong Zhang, Zihang Dai and Manuel Kroiss — all from xAI&rsquo;s founding team — launched Epochal this week with Time Portal, built in 90 days. It holds more than a trillion archived web pages going back to 1996, and agents can only browse the internet as it existed on one past date at a time — no peeking at how the story ended. The idea: train AI to predict the future by making it live through thousands of yesterdays, one day at a time, the way people do. Bloomberg reported Zhang has put $100 million into the startup, per an unnamed source.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Today&rsquo;s models have read everything and lived through nothing — they already know every ending, so their &ldquo;predictions&rdquo; are partly memory. A training ground with the future honestly locked away is a genuinely new idea, and forecasting is quietly underneath almost every business decision.</div>
+              <a class="src" href="https://dailycaller.com/2026/11/25/xai-elon-musk-guodong-zhang-zihang-dai-manuel-kroiss-time-machine" target="_blank" rel="noopener">SOURCE → DAILY CALLER · NOV 25</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">06</span><span class="stag">ENTERPRISE</span><span class="stag">AGENTS</span><span class="sdate">NOV 20, 2026</span></div>
-              <h3>At Linear, AI agents now file more than half the tickets</h3>
-              <p>Project tool Linear just hit $100 million in annual recurring revenue with more than 40,000 paying customers &mdash; and AI agents now create over 50% of its issue tickets, up from 3% a year ago. This is the company that famously never hired a single sales rep; now its customers&rsquo; agents are among its busiest users.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: This is what agent adoption looks like in real numbers instead of demos: software talking to software, at scale, inside an ordinary work tool people already pay for.</div>
-              <a class="src" href="https://tokenreporter.ai/" target="_blank" rel="noopener">SOURCE → THE TOKEN REPORTER</a>
+              <div class="story-top"><span class="stag">06</span><span class="stag">OPEN SOURCE</span><span class="stag">SECURITY</span><span class="sdate">NOV 26, 2026</span></div>
+              <h3>OpenAI and Cisco open-sourced a shield for servers that cannot be patched yet</h3>
+              <p>Released this week, Shirudo is an open-source Linux runtime from OpenAI and Cisco&rsquo;s Isovalent team — the people behind Cilium and Tetragon. When a vulnerability drops and the real fix is days away, AI agents write a temporary &ldquo;shield&rdquo;: a small, verified eBPF program inside the kernel that blocks the attack while normal traffic keeps flowing and the service stays up. It is pre-release code, and it needs TPM 2.0 hardware plus a patched kernel, so it is not for everyone yet.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The most dangerous window in security is the gap between &ldquo;we found the hole&rdquo; and &ldquo;we shipped the fix&rdquo; — today that gap usually means choosing between staying exposed and taking the service down. A safe, temporary third option would matter to every team running servers.</div>
+              <a class="src" href="https://aidailypost.com/news/openai-cisco-release-shirudo-open-source" target="_blank" rel="noopener">SOURCE → AI DAILY POST · NOV 26</a>
+            </article>
+            <article class="story">
+              <div class="story-top"><span class="stag">07</span><span class="stag">OPEN SOURCE</span><span class="stag">NVIDIA</span><span class="sdate">NOV 26, 2026</span></div>
+              <h3>NVIDIA gave away the training data behind its document-reading model</h3>
+              <p>NVIDIA published the data and fine-tuning recipe behind Nemotron 3.5 Parse on November 26 — a small model that turns page images into structured text, keeping reading order, tables, charts and boxes. The release includes about 9.98 million rendered charts, 1 million rendered HTML tables and 7.9 million multilingual document pages, plus the full training recipe. One caution: the model has its own licence and the datasets do not yet carry a blanket reuse licence, so check the terms before commercial training.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: So much real-world data work is still &ldquo;read this pile of PDFs and make it a table.&rdquo; Open data at this scale lets small teams build that skill themselves instead of renting it — just read the licence first, like NVIDIA itself is telling you to.</div>
+              <a class="src" href="https://thelatentdaily.com/articles/open-source-ai-week-laminar-harness-adapters/" target="_blank" rel="noopener">SOURCE → THE LATENT DAILY · NOV 26</a>
             </article>
           </div>
-          <div class="watch-strip"><b>WATCH</b>Also moving: OpenAI says layered defenses cut successful attacks that extract a model&rsquo;s hidden reasoning from 54% to 0.2% on GPT-6.2 Astra. Google previewed semantic checks that review an agent&rsquo;s planned tool calls before they run, and anomaly detection that now watches agents on other clouds too. Claude got a fresh mobile design, and Claude Code can now draw charts on request. ChatGPT Space is rolling out to Plus users globally.</div>
-          <div class="watch-strip" style="margin-top:14px"><b>SIGN-OFF</b>That is today&rsquo;s Radar. A possible proof of math&rsquo;s biggest mystery, a $901 billion reality check, and a frontier-class model that fits on a laptop. Some Saturdays are quiet &mdash; this was not one of them. See you tomorrow. &mdash; Akanksha</div>
+          <div class="watch-strip"><b>WATCH</b>Also moving: OpenAI is merging ChatGPT&rsquo;s Chat and Work into one experience with a single shared usage meter — most people will not notice, but the heaviest users may hit caps sooner, with a wider rollout in December. DeepMind says its own AI agents now control part of the lab&rsquo;s compute budget to run experiments for future Gemini models — with VP Koray Kavukcuoglu stressing full self-improvement is still far off. Anthropic shrank its machine-checked Riemann proof by 99.6%, from about 17 million lines of Lean to 300k readable ones. Thinking Machines released Inkling 2 Mini, a 26B model built to run locally. And Dubai-based XEBO.ai raised a $10.5M Series A for turning customer and employee feedback into decision-ready insights.</div>
+          <div class="watch-strip" style="margin-top:14px"><b>SIGN-OFF</b>That is today&rsquo;s Radar. A small model with the right tools beat a giant one guessing, an AI rebuilt its own engine room, and the math claims came with their homework still to check. The theme today is simple: tools and proof beat size and talk. See you tomorrow. &mdash; Akanksha</div>
         </div>
       </div>
     </div>
