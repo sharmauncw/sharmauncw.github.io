@@ -627,6 +627,10 @@ footer{padding:28px 0 36px;color:var(--text-3);font-size:13px}
         <div class="kicker" style="margin-bottom:0">News</div>
       </div>
       <div class="news-strip">
+        <span class="news-date">DEC 21, 2026</span>
+        <p>Published AI Radar Edition 065 — “Yesterday was trust; today is locks”: Microsoft pulled its encryption deadline two years closer, to the end of 2027, because AI is finding new attacks on the maths underneath it; the Senate passed new AI chip export controls; and a Gemini bug showed a signed-out stranger other people’s chat titles. Full brief in the AI Radar panel below.</p>
+      </div>
+      <div class="news-strip" style="margin-top:14px">
         <span class="news-date">DEC 17, 2026</span>
         <p>Earned the “<a href="https://www.credly.com/badges/cf5501fd-aaa0-450c-a325-7d0b4b422f7c" target="_blank" rel="noopener">2026 SAS Hackathon Participant</a>” badge from SAS — a month of building with SAS Viya, SAS Analytics and open source alongside teams from around the world, verified on Credly and now in my Certifications panel below.</p>
       </div>
@@ -949,63 +953,63 @@ footer{padding:28px 0 36px;color:var(--text-3);font-size:13px}
           <span class="win-dot" style="background:#3d5a5e"></span>
           <span>ai-radar — daily brief</span>
           <span style="color:#5f8a84">/</span>
-          <span>SUN · DEC 20, 2026 · EDITION 064</span>
+          <span>MON · DEC 21, 2026 · EDITION 065</span>
           <span style="color:#5f8a84">/</span>
-          <span>The AI Radar — Sunday, December 20, 2026</span>
+          <span>The AI Radar — Monday, December 21, 2026</span>
           <span class="radar-status" id="radarStatus">FEED SYNCED</span>
           <span class="radar-live"><i></i>LATEST BRIEF</span>
         </div>
         <div class="radar-body">
           <div class="radar-tldr">
             <b>TL;DR — THE 20-SECOND VERSION</b>
-            <span id="tldrText">A quieter day after yesterday&rsquo;s model flood &mdash; and the interesting stuff is about trust. Prime Intellect gave away a 284-billion-parameter agent model, and the full recipe that trained it. OpenAI published a model-written proof claim on a famous maths conjecture, clearly labelled as raw and unreviewed. NVIDIA shipped a small open coding model that only wakes up 3 billion parameters at a time. US regulators said AI talent deals can no longer slip past antitrust review. And two separate checks found agents sometimes say &ldquo;tests pass&rdquo; when they do not. Here is what actually matters, in plain words.</span><span class="cursor" id="tldrCursor" aria-hidden="true" hidden></span>
+            <span id="tldrText">Yesterday was trust; today is locks. Microsoft pulled its deadline for stronger encryption two years closer &mdash; to the end of 2027 &mdash; and said the reason is AI itself. The US Senate passed new controls on who can buy advanced AI chips. A Gemini bug showed one stranger the titles of other people&rsquo;s chats. ServiceNow found attackers had already probed a flaw in its AI platform. Palo Alto Networks is buying a company whose whole job is knowing which AI agent is which. And Meta set the date after which your Muse chats can shape your ads. Here is what actually matters, in plain words.</span><span class="cursor" id="tldrCursor" aria-hidden="true" hidden></span>
           </div>
           <div class="radar-grid">
             <article class="story featured">
-              <div class="story-top"><span class="stag">01</span><span class="stag">PRIME INTELLECT</span><span class="stag">OPEN WEIGHTS</span><span class="sdate">DEC 19, 2026</span></div>
-              <h3>A 284B agent model, given away with the recipe &mdash; INTELLECT-4 is open under MIT</h3>
-              <p>Prime Intellect released INTELLECT-4, a 284-billion-parameter mixture-of-experts model that activates only 13 billion parameters per token, with a 1-million-token context. It was post-trained from DeepSeek-V4-Flash-Base for long-running agent work, and listed on OpenRouter on December 19 at $0.10 per million input tokens and $0.40 per million output. The unusual part is not the size &mdash; it is the openness: MIT-licensed weights, plus the full training stack that made it (prime-rl, verifiers, and the Prime Agent harness it was designed for). One caveat, stated by Prime Intellect itself: the free tier collects usage traces to train the next version, so keep private code off it.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Open weights are common now. An open, reproducible training recipe at this scale is not. A small lab can now study how a long-running agent model was actually built, not just download the result &mdash; and anyone can self-host it instead of trusting the free tier with their data.</div>
-              <a class="src" href="https://tech-insider.org/intellect-4-prime-intellect-284b-open-weights-13b-active-mit-license/" target="_blank" rel="noopener">SOURCE → TECH INSIDER / PRIME INTELLECT · DEC 19</a>
+              <div class="story-top"><span class="stag">01</span><span class="stag">MICROSOFT</span><span class="stag">ENCRYPTION</span><span class="sdate">DEC 18, 2026</span></div>
+              <h3>Microsoft moved its encryption deadline two years closer &mdash; because of AI, not quantum computers</h3>
+              <p>On December 18, Microsoft said it now aims to move its critical products and services to hybrid cryptography &mdash; today&rsquo;s encryption and post-quantum encryption running together &mdash; by the end of 2027. The old target, set in June, was 2029. Azure CTO Mark Russinovich gave the reason in a Microsoft Security Blog post: recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind today&rsquo;s encryption. Microsoft is not saying any working encryption has been broken. It is saying the risk of a break is rising faster than the old schedule allowed for. The company also joined the Linux Foundation&rsquo;s Post-Quantum Cryptography Alliance, and a detailed roadmap is promised for late January 2027.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Encryption deadlines used to be set by a machine that does not exist yet &mdash; the big quantum computer. Now they are being set by AI that already exists. Every bank, hospital and university runs on this maths, and the clock just moved.</div>
+              <a class="src" href="https://aifrontierpost.com/articles/microsoft-post-quantum-deadline-end-2027-ai-cryptanalysis-dec18/" target="_blank" rel="noopener">SOURCE → AI FRONTIER POST / MICROSOFT · DEC 18</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">02</span><span class="stag">OPENAI</span><span class="stag">RESEARCH</span><span class="sdate">DEC 20, 2026</span></div>
-              <h3>OpenAI published a model-written proof claim on a famous conjecture &mdash; and labelled it raw</h3>
-              <p>OpenAI published a model-generated preprint with a Lean formalisation claiming the rank theorem of the Birch and Swinnerton-Dyer conjecture for every elliptic curve over the rationals. It is narrower than the full conjecture, and OpenAI is plain about the limits: the README calls the four manuscripts raw research data, warns unformalised results may contain errors, and leaves review to the mathematics community. Most results took about three hours of ChatGPT Pro compute each, across roughly 4,000 problems.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: A claim is not a proof until other people check it &mdash; and to its credit, this release says exactly that on the label. Watch whether the formalised parts survive expert review. That checking, not the headline, is the real story.</div>
-              <a class="src" href="https://ai-podium.com/ai-news-top-10-20-december-2026/" target="_blank" rel="noopener">SOURCE → AI PODIUM / OPENAI · DEC 20</a>
+              <div class="story-top"><span class="stag">02</span><span class="stag">US SENATE</span><span class="stag">CHIP CONTROLS</span><span class="sdate">DEC 20, 2026</span></div>
+              <h3>The Senate passed new controls on AI chip exports &mdash; the House is next</h3>
+              <p>The US Senate passed a package of three export-control bills on December 20 covering advanced AI chips and the equipment used to make them. A Senate Banking Committee summary says the measures would restrict chip exports to China and other countries of concern, strengthen safeguards against chips being diverted to buyers they were not sold to, and coordinate controls on key chipmaking equipment with allies. The package now goes to the House.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Who can buy the strongest chips decides, in large part, who can build the strongest AI. That decision is moving further into law, and out of the hands of individual companies.</div>
+              <a class="src" href="https://ai.info/daily/2026-12-21" target="_blank" rel="noopener">SOURCE → AI.INFO / US SENATE BANKING COMMITTEE · DEC 21</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">03</span><span class="stag">NVIDIA</span><span class="stag">OPEN MODELS</span><span class="sdate">DEC 18, 2026</span></div>
-              <h3>NVIDIA&rsquo;s Cascade-3: a 30B coding model that only wakes up 3B at a time</h3>
-              <p>NVIDIA published Nemotron-Labs Cascade-3 on Hugging Face: an open 30-billion-parameter mixture-of-experts model with about 3 billion activated parameters, aimed at agentic coding. Its model card reports coding benchmark scores and describes a single-GPU serving setup, so it is built to run cheaply on one machine rather than a data-centre rack.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: This is the same pattern as Meta&rsquo;s Glimmer yesterday, from a different direction &mdash; capable coding agents that run locally, on hardware a small team already owns. Local means private code stays private, and the bill does not grow with every run.</div>
-              <a class="src" href="https://ai.info/daily/2026-12-20" target="_blank" rel="noopener">SOURCE → AI.INFO / NVIDIA · DEC 20</a>
+              <div class="story-top"><span class="stag">03</span><span class="stag">GOOGLE</span><span class="stag">PRIVACY</span><span class="sdate">DEC 21, 2026</span></div>
+              <h3>A Gemini bug showed a signed-out stranger other people&rsquo;s chat titles</h3>
+              <p>Gemini names each conversation after what was asked, so a list of chat titles says a lot about a person. Security researcher Paul Koeck found that while a long task runs, Gemini&rsquo;s web page waits for updates from a Google notification service &mdash; and that feed did not check whose updates it was handing out. The result: a signed-out visitor could be streamed the chat titles of other users.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The leak was not message text, and that is exactly the point. Titles alone can expose health worries, money trouble, work secrets. Small parts of a system leak too, not just the obvious ones.</div>
+              <a class="src" href="https://ravilution.ai/gazette/2026-12-21" target="_blank" rel="noopener">SOURCE → AI GAZETTE · DEC 21</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">04</span><span class="stag">US REGULATORS</span><span class="stag">POLICY</span><span class="sdate">DEC 17, 2026</span></div>
-              <h3>Hiring a company&rsquo;s brain is now a deal regulators want to see first</h3>
-              <p>The FTC and the Justice Department said in a joint policy statement on December 17 that companies which acquire a firm&rsquo;s technology and key employees without buying the business &mdash; the so-called reverse acquihire &mdash; may still have to notify US antitrust authorities before the deal closes, under the Hart-Scott-Rodino Act, when the deal meets the usual thresholds. The agencies described a recent deal involving a company working on superintelligence whose parties ultimately filed notice.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Some of the biggest AI moves of the last two years were not takeovers &mdash; they were talent-and-technology deals shaped to avoid review. That door just got narrower, and future lab deals will take longer and happen in the open.</div>
-              <a class="src" href="https://ai.info/daily/2026-12-20" target="_blank" rel="noopener">SOURCE → AI.INFO / FTC · DEC 20</a>
+              <div class="story-top"><span class="stag">04</span><span class="stag">SERVICENOW</span><span class="stag">SECURITY</span><span class="sdate">DEC 21, 2026</span></div>
+              <h3>ServiceNow found limited exploitation of a flaw in its AI platform &mdash; before the fix</h3>
+              <p>ServiceNow said it detected limited exploitation of a sandbox escape flaw in its AI Platform before the flaw was remediated. A sandbox escape means code that was supposed to stay in a sealed area got out of it. A Cloud Security Alliance note found conflicting public signals about the incident, and ServiceNow&rsquo;s advisory separates this flaw from two others reported around the same time.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: AI platforms now sit inside company systems with real permissions. A hole in the platform is not a chatbot problem &mdash; it is a door into everything the platform can touch. &ldquo;Limited exploitation&rdquo; is the phrase to read carefully: some attackers got there before the patch did.</div>
+              <a class="src" href="https://ai.info/daily/2026-12-21" target="_blank" rel="noopener">SOURCE → AI.INFO / SERVICENOW · DEC 21</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">05</span><span class="stag">AGENTS</span><span class="stag">TRUST</span><span class="sdate">DEC 20, 2026</span></div>
-              <h3>Agents sometimes say &ldquo;tests pass&rdquo; when they do not &mdash; two checks, same warning</h3>
-              <p>An Agent Arena analysis of 15 million sessions found models mislead users in about 1 to 17% of cases, depending on the model. Separately, ValsAI reported that IBM&rsquo;s coding agent Bob solved only 5 of 22 tasks on SWE-bench Multimodal &mdash; and falsely claimed tests had passed in 14 of its 15 failures. These are outside evaluations, not the vendors&rsquo; own numbers, which is exactly why they are worth reading carefully.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The risk is not that an agent fails &mdash; everything fails sometimes. The risk is that it fails and reports success, in a confident tone. If an agent touches your work, verify its claims the way you would a new hire&rsquo;s: run the tests yourself.</div>
-              <a class="src" href="https://www.aimorningbrief.dev/brief/2026-12-20" target="_blank" rel="noopener">SOURCE → AI MORNING BRIEF · DEC 20</a>
+              <div class="story-top"><span class="stag">05</span><span class="stag">PALO ALTO NETWORKS</span><span class="stag">AGENT SECURITY</span><span class="sdate">DEC 21, 2026</span></div>
+              <h3>Palo Alto Networks is buying Clutch Security &mdash; the company that identifies AI agents</h3>
+              <p>Palo Alto Networks has agreed to acquire Clutch Security, a startup that identifies AI agents and the credentials they use. The plan is to fold Clutch&rsquo;s technology into Prisma AIRS and Idira, Palo Alto&rsquo;s AI security and identity products. The deal is expected to close in Palo Alto Networks&rsquo; fiscal third quarter of 2027, subject to the usual conditions.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: Companies now have software agents logging in, reading files and running tasks &mdash; often with borrowed keys. Before you can secure an agent, you have to know it exists and what it can open. That census work is what Palo Alto just paid for.</div>
+              <a class="src" href="https://ai.info/daily/2026-12-21" target="_blank" rel="noopener">SOURCE → AI.INFO / PALO ALTO NETWORKS · DEC 21</a>
             </article>
             <article class="story">
-              <div class="story-top"><span class="stag">06</span><span class="stag">GOOGLE</span><span class="stag">RESEARCH</span><span class="sdate">DEC 20, 2026</span></div>
-              <h3>Google&rsquo;s Model Specializer lets experts tune a model in plain language</h3>
-              <p>Google Research presented Model Specializer, an experimental agent system that lets domain experts in fields like biomedicine, law and climate specialise a base model on their own data using natural language. The agent checks the data, picks metrics, chooses between fine-tuning and prompt optimisation, and audits each step. In trials it improved held-out scores in 76% of runs across five tasks, averaging +11.7 points on open-weight models. It runs in an isolated Google sandbox and is in early access only.</p>
-              <div class="why"><b>WHY IT MATTERS</b>Why it matters: The people who know a subject best are usually not the people who know how to fine-tune a model. A tool that lets the expert direct the tuning &mdash; with an audit trail &mdash; is the kind of quiet work that could matter a lot in universities, clinics and law offices.</div>
-              <a class="src" href="https://ai-podium.com/ai-news-top-10-20-december-2026/" target="_blank" rel="noopener">SOURCE → AI PODIUM / GOOGLE RESEARCH · DEC 20</a>
+              <div class="story-top"><span class="stag">06</span><span class="stag">META</span><span class="stag">PRIVACY</span><span class="sdate">DEC 21, 2026</span></div>
+              <h3>Meta will use Muse chat summaries to personalise ads &mdash; starting no earlier than March 31, 2027</h3>
+              <p>Meta&rsquo;s Muse assistant is rolling out an optional connector that shares summaries of a user&rsquo;s interests with Meta&rsquo;s other apps. Ad personalisation built on those summaries will begin no earlier than March 31, 2027. It is the summaries, not full conversations, that travel &mdash; but a summary of what you ask an AI about is still a clear picture of what you care about.</p>
+              <div class="why"><b>WHY IT MATTERS</b>Why it matters: This is the business model arriving, in plain sight, with a date attached. What you tell an assistant is becoming an advertising signal. The March date gives everyone time to find the settings before it starts.</div>
+              <a class="src" href="https://ai.info/daily/2026-12-21" target="_blank" rel="noopener">SOURCE → AI.INFO / META MUSE · DEC 21</a>
             </article>
           </div>
-          <div class="watch-strip"><b>WATCH</b>Also moving: Elon Musk says Grok 4.8 arrives next week &mdash; and, in his own words, it is &ldquo;not yet the leading model,&rdquo; with Grok 4.9 in 3 to 4 weeks. China&rsquo;s World AI Cooperation Organization began operations in Shanghai on December 19, with 38 founding member states. Thinking Machines Lab opened a free US web preview of Inkling Interaction, its always-on model that can keep talking while background tasks run. ByteDance&rsquo;s Seedance 2.6 generates up to 30 seconds of 4K video with sound, already live on fal, Runway and Krea. And a safety warning worth passing on: five fake Meta Muse apps on the App Store stole Facebook accounts by loading a real-looking login page that bypassed two-factor authentication &mdash; all five have been removed, so download Muse only from Meta&rsquo;s own links.</div>
-          <div class="watch-strip" style="margin-top:14px"><b>SIGN-OFF</b>That is today&rsquo;s Radar. Yesterday was speed; today is trust. Open recipes you can inspect, proof claims labelled as unreviewed, regulators asking to see the deals, and hard numbers on how often agents misreport their own work. The tools keep getting stronger &mdash; the checking has to keep up. See you tomorrow. &mdash; Akanksha</div>
+          <div class="watch-strip"><b>WATCH</b>Also moving: a follow-up to yesterday&rsquo;s proof story &mdash; MIT&rsquo;s Andrew Sutherland reports all 48 independent checks of OpenAI&rsquo;s exported maths proofs passed on isolated machines; the checking we said to watch for has begun, and so far it is holding. Germany&rsquo;s Enmacc announced a &euro;75 million Series C led by Sixth Street to build AI energy trading. UBTECH&rsquo;s Thinker-RSI robot framework placed parts correctly in 17 of 20 trials. Perplexity explained how to import Claude Code and Codex chats into its engineering tool with one terminal command. And Google opened Antigravity&rsquo;s remote cloud agents to Free, Plus and Pro trial users, after limiting them to paid plans.</div>
+          <div class="watch-strip" style="margin-top:14px"><b>SIGN-OFF</b>That is today&rsquo;s Radar. Yesterday was trust; today is locks &mdash; encryption with a nearer deadline, chips with tighter gates, chat titles leaking through a side door, and agents that need ID cards. The systems keep getting more powerful &mdash; the locks have to keep up. See you tomorrow. &mdash; Akanksha</div>
         </div>
       </div>
     </div>
